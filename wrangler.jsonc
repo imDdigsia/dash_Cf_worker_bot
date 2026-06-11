@@ -1,0 +1,26 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "cloudflare-dns-bot",
+  "main": "src/index.js",
+  "compatibility_date": "2025-04-01",
+  "compatibility_flags": ["nodejs_compat"],
+  "workers_dev": true,
+  "kv_namespaces": [
+    {
+      "binding": "AUTHORIZED_USERS",
+      "id": "REPLACE_WITH_AUTHORIZED_USERS_ID",
+      "preview_id": "REPLACE_WITH_AUTHORIZED_USERS_PREVIEW_ID"
+    },
+    {
+      "binding": "CONFIG",
+      "id": "REPLACE_WITH_CONFIG_ID",
+      "preview_id": "REPLACE_WITH_CONFIG_PREVIEW_ID"
+    }
+  ],
+  "vars": {
+    "ENVIRONMENT": "production"
+  },
+  "triggers": {
+    "crons": []
+  }
+}
